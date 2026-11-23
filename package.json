@@ -47,5 +47,15 @@
   "publishConfig": {
     "registry": "http://localhost:4873",
     "access": "restricted"
+  },
+  "uilo": {
+    "titles": {
+      "zh-CN": "受控状态",
+      "en-US": "Controllable state"
+    }
+  },
+  "dependencies": {
+    "@uilo/kit-tokens": "^0.1.1",
+    "@uilo/kit-style": "^0.1.0"
   }
 }
