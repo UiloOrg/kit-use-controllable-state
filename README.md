@@ -1,5 +1,7 @@
 # @uilo/kit-use-controllable-state
 
+简体中文 | [English](https://github.com/UiloOrg/kit-use-controllable-state/blob/main/README.en.md)
+
 统一受控与非受控状态，供 `v-model` 组件复用。
 
 ## 安装

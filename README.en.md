@@ -1,5 +1,7 @@
 # @uilo/kit-use-controllable-state
 
+[简体中文](https://github.com/UiloOrg/kit-use-controllable-state/blob/main/README.md) | English
+
 Unified controlled and uncontrolled state for `v-model` components.
 
 ## Install
