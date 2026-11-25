@@ -1,16 +1,16 @@
 # @uilo/kit-use-controllable-state
 
-[简体中文](https://github.com/UiloOrg/kit-use-controllable-state/blob/main/README.md) | English
+[English](https://github.com/UiloOrg/kit-use-controllable-state/blob/main/README.md) | 简体中文
 
-Unified controlled and uncontrolled state for `v-model` components.
+统一受控与非受控状态，供 `v-model` 组件复用。
 
-## Install
+## 安装
 
 ```bash
 pnpm add @uilo/kit-use-controllable-state
 ```
 
-## Usage
+## 使用
 
 ```ts
 import { ref } from 'vue';
@@ -24,6 +24,6 @@ const { state, setState } = useControllableState({
 });
 ```
 
-- Passing `value` enables controlled mode; `setState` only calls `onChange`.
-- Without `value`, internal state is used with `defaultValue` as the initial value.
-- Requires Vue 3.5+.
+- 传入 `value` 时为受控模式，`setState` 只触发 `onChange`。
+- 未传 `value` 时使用内部状态，`defaultValue` 为初始值。
+- 依赖 Vue 3.5+。
