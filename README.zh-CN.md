@@ -4,6 +4,8 @@
 
 统一受控与非受控状态，供 `v-model` 组件复用。
 
+- 文档：[uilo.dev/zh-CN/components/kit-use-controllable-state](https://uilo.dev/zh-CN/components/kit-use-controllable-state)
+
 ## 安装
 
 ```bash

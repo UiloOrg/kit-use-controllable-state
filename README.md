@@ -4,6 +4,8 @@ English | [简体中文](https://github.com/UiloOrg/kit-use-controllable-state/b
 
 Unified controlled and uncontrolled state for `v-model` components.
 
+- Documentation: [uilo.dev/components/kit-use-controllable-state](https://uilo.dev/components/kit-use-controllable-state)
+
 ## Install
 
 ```bash
