@@ -25,8 +25,11 @@ import { ref } from 'vue';
 
 import { useControllableState } from '@uilo/kit-use-controllable-state';
 
+const PARENT_DEFAULT = 'From parent';
+const PARENT_UPDATED = 'Updated value';
+
 const uncontrolled = useControllableState({ defaultValue: 'Internal state' });
-const parentValue = ref('From parent');
+const parentValue = ref(PARENT_DEFAULT);
 const controlled = useControllableState({ value: parentValue, defaultValue: '' });
 
 const update = (event: Event) => {
@@ -34,7 +37,7 @@ const update = (event: Event) => {
 };
 
 const toggle = () => {
-  parentValue.value = parentValue.value === 'From parent' ? 'Updated value' : 'From parent';
+  parentValue.value = parentValue.value === PARENT_DEFAULT ? PARENT_UPDATED : PARENT_DEFAULT;
   controlled.setState(parentValue.value);
 };
 </script>

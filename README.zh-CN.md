@@ -25,8 +25,11 @@ import { ref } from 'vue';
 
 import { useControllableState } from '@uilo/kit-use-controllable-state';
 
+const PARENT_DEFAULT = '来自父级';
+const PARENT_UPDATED = '更新后的值';
+
 const uncontrolled = useControllableState({ defaultValue: '内部状态' });
-const parentValue = ref('来自父级');
+const parentValue = ref(PARENT_DEFAULT);
 const controlled = useControllableState({ value: parentValue, defaultValue: '' });
 
 const update = (event: Event) => {
@@ -34,7 +37,7 @@ const update = (event: Event) => {
 };
 
 const toggle = () => {
-  parentValue.value = parentValue.value === '来自父级' ? '更新后的值' : '来自父级';
+  parentValue.value = parentValue.value === PARENT_DEFAULT ? PARENT_UPDATED : PARENT_DEFAULT;
   controlled.setState(parentValue.value);
 };
 </script>
