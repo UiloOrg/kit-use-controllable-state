@@ -21,7 +21,9 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "ci": "uilo-ci",
-    "test:rules": "uilo-rules index --write && uilo-rules validate && uilo-rules check-rules && uilo-rules index --check"
+    "test:rules": "uilo-rules validate && uilo-rules check-rules && uilo-rules index --check",
+    "prepare": "simple-git-hooks",
+    "postinstall": "uilo-rules index --write"
   },
   "peerDependencies": {
     "vue": "^3.5.0"

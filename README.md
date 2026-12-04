@@ -21,6 +21,8 @@ pnpm add @uilo/kit-use-controllable-state
 
 ```vue
 <script setup lang="ts">
+import { UButton } from '@uilo/kit-button';
+import { UInput } from '@uilo/kit-input';
 import { ref } from 'vue';
 
 import { useControllableState } from '@uilo/kit-use-controllable-state';
@@ -32,10 +34,6 @@ const uncontrolled = useControllableState({ defaultValue: 'Internal state' });
 const parentValue = ref(PARENT_DEFAULT);
 const controlled = useControllableState({ value: parentValue, defaultValue: '' });
 
-const update = (event: Event) => {
-  uncontrolled.setState((event.target as HTMLInputElement).value);
-};
-
 const toggle = () => {
   parentValue.value = parentValue.value === PARENT_DEFAULT ? PARENT_UPDATED : PARENT_DEFAULT;
   controlled.setState(parentValue.value);
@@ -46,25 +44,23 @@ const toggle = () => {
   <div class="controllable-demo">
     <section class="demo-item">
       <h3 class="demo-item__title">Uncontrolled</h3>
-      <input
+      <UInput
         class="controllable-demo__input"
-        :value="uncontrolled.state.value"
+        :model-value="uncontrolled.state.value"
         aria-label="Uncontrolled input"
-        @input="update"
+        @update:model-value="uncontrolled.setState"
       />
       <p class="controllable-demo__hint">Kept by internal state and updated through setState.</p>
     </section>
     <section class="demo-item">
       <h3 class="demo-item__title">Controlled</h3>
-      <input
+      <UInput
         class="controllable-demo__input"
-        :value="controlled.state.value"
+        :model-value="controlled.state.value"
         aria-label="Controlled input"
         readonly
       />
-      <button type="button" class="controllable-demo__button" @click="toggle">
-        Toggle parent value
-      </button>
+      <UButton variant="secondary" @click="toggle">Toggle parent value</UButton>
     </section>
   </div>
 </template>
@@ -90,23 +86,7 @@ const toggle = () => {
 }
 
 .controllable-demo__input {
-  width: min(280px, 100%);
-  padding: var(--uilo-space-2) var(--uilo-space-3);
-  border: 1px solid var(--uilo-color-border-subtle);
-  border-radius: var(--uilo-radius-md);
-  background: var(--uilo-color-bg-surface);
-  color: var(--uilo-color-text-primary);
-  font-size: var(--uilo-font-size-14);
-}
-
-.controllable-demo__button {
-  padding: var(--uilo-space-2) var(--uilo-space-4);
-  border: 1px solid var(--uilo-color-border-subtle);
-  border-radius: var(--uilo-radius-md);
-  background: transparent;
-  color: var(--uilo-color-text-primary);
-  font-size: var(--uilo-font-size-13);
-  cursor: pointer;
+  max-width: 280px;
 }
 
 .controllable-demo__hint {
