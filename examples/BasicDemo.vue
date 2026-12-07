@@ -64,7 +64,7 @@ const toggle = () => {
 }
 
 .controllable-demo__input {
-  max-width: 280px;
+  max-width: var(--uilo-size-280);
 }
 
 .controllable-demo__hint {
