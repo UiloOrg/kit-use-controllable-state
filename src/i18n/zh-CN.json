@@ -1,0 +1,5 @@
+{
+  "meta.title": "受控状态",
+  "meta.description": "统一受控与非受控状态，供 `v-model` 组件复用。",
+  "examples.BasicDemo": "基础用法"
+}

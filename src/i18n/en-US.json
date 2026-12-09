@@ -1,0 +1,5 @@
+{
+  "meta.title": "Controllable state",
+  "meta.description": "Unified controlled and uncontrolled state for `v-model` components.",
+  "examples.BasicDemo": "Basic usage"
+}

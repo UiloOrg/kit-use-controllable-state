@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
+    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+  </picture>
+</p>
+
 # 受控状态 @uilo/kit-use-controllable-state
 
 [English](https://github.com/UiloOrg/kit-use-controllable-state/blob/main/README.md) | 简体中文
@@ -86,7 +93,7 @@ const toggle = () => {
 }
 
 .controllable-demo__input {
-  max-width: 280px;
+  max-width: var(--uilo-size-280);
 }
 
 .controllable-demo__hint {
