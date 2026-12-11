@@ -1,6 +1,6 @@
 {
   "name": "@uilo/kit-use-controllable-state",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Uilo 受控/非受控状态 hook",
   "type": "module",
   "main": "./dist/index.js",
@@ -23,7 +23,6 @@
     "ci": "uilo-ci",
     "test:rules": "uilo-rules validate && uilo-rules check-rules && uilo-rules index --check",
     "prepare": "simple-git-hooks",
-    "postinstall": "uilo-rules index --write",
     "changelog": "pnpm changelog:en && pnpm changelog:zh",
     "changelog:en": "conventional-changelog -p conventionalcommits -r 0 -o CHANGELOG.md",
     "changelog:zh": "conventional-changelog -p conventionalcommits -r 0 -n changelog.zh-CN.config.mjs -o CHANGELOG.zh-CN.md",
@@ -41,7 +40,7 @@
     "typescript": "^5.7.2",
     "vitest": "^2.1.8",
     "vue": "3.5.13",
-    "@uilo/cli-publish": "^0.1.0",
+    "@uilo/cli-publish": "^0.1.1",
     "@uilo/config": "^0.2.0"
   },
   "engines": {
@@ -64,7 +63,7 @@
     }
   },
   "dependencies": {
-    "@uilo/kit-style": "^0.1.0",
-    "@uilo/kit-tokens": "^0.1.1"
+    "@uilo/kit-style": "^0.1.1",
+    "@uilo/kit-tokens": "^0.1.3"
   }
 }
