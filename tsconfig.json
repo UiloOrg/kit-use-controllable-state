@@ -1,10 +1,12 @@
 {
-  "extends": "../../../tsconfig.base.json",
+  "extends": "@uilo/config/tsconfig",
   "compilerOptions": {
     "exactOptionalPropertyTypes": false,
     "rootDir": "src",
     "outDir": "dist",
     "types": []
   },
-  "include": ["src/**/*.ts"]
+  "include": [
+    "src/**/*.ts"
+  ]
 }
