@@ -9,8 +9,6 @@
 
 English | [简体中文](https://github.com/UiloOrg/kit-use-controllable-state/blob/main/README.zh-CN.md)
 
-> Auto-generated. Edit `content/zh-CN.md` in this package, then run `pnpm docs:gen`.
-
 Unified controlled and uncontrolled state for `v-model` components.
 
 - Category: Hooks

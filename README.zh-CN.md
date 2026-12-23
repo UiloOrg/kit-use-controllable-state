@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-use-controllable-state/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改包内 `content/zh-CN.md` 后运行 `pnpm docs:gen`。
-
 统一受控与非受控状态，供 `v-model` 组件复用。
 
 - 分类：组合式函数
