@@ -12,7 +12,6 @@
 统一受控与非受控状态，供 `v-model` 组件复用。
 
 - 分类：组合式函数
-- 起始版本：0.1.3
 - 仓库：[UiloOrg/kit-use-controllable-state](https://github.com/UiloOrg/kit-use-controllable-state)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/kit-use-controllable-state](https://uiloorg.github.io/kit/zh-CN/components/kit-use-controllable-state)
 
