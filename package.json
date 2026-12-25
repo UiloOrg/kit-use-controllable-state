@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-use-controllable-state",
   "version": "1.0.0",
-  "description": "Uilo 受控/非受控状态 hook",
+  "description": "Uilo controlled and uncontrolled state hook",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
