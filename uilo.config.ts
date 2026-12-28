@@ -10,8 +10,13 @@ export default defineUiloConfig({
       slug: 'kit-use-controllable-state',
       siteId: 'kit',
       sitePath: 'components/kit-use-controllable-state',
-      category: {"zh-CN":"组合式函数","en-US":"Hooks"},
-      readmeBanner: {"light":"/brand/uilo-kit-lockup.svg","dark":"/brand/uilo-kit-lockup-dark.svg","alt":"Uilo Kit","width":168},
+      category: { 'zh-CN': '组合式函数', 'en-US': 'Hooks' },
+      readmeBanner: {
+        light: '/brand/uilo-kit-lockup.svg',
+        dark: '/brand/uilo-kit-lockup-dark.svg',
+        alt: 'Uilo Kit',
+        width: 168,
+      },
     },
   },
 });
