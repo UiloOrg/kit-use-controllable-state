@@ -40,7 +40,9 @@
     "prettier": "^3.4.2",
     "typescript": "^5.7.2",
     "vitest": "^2.1.8",
-    "vue": "3.5.13"
+    "vue": "3.5.13",
+    "@vitest/browser": "2.1.9",
+    "playwright": "^1.65.1"
   },
   "engines": {
     "node": ">=24"
