@@ -1,6 +1,6 @@
 {
   "name": "@uilo/kit-use-controllable-state",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Uilo controlled and uncontrolled state hook",
   "type": "module",
   "main": "./dist/index.js",
